@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Live Location Tracker</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <h2 id="greeting">Hi</h2>
+    <div style="display:flex; align-items:center; gap:12px;">
+      <span class="status-pill" id="statusPill"><span class="dot"></span><span id="statusText">Not sharing</span></span>
+      <button class="secondary" id="logoutBtn">Log out</button>
+    </div>
+  </div>
+
+  <div class="dashboard-body">
+    <button id="toggleShare">Start Sharing Location</button>
+    <p class="error-msg" id="errorMsg"></p>
+
+    <div class="info-box">
+      <div class="row"><span>Latitude</span><span id="lat">—</span></div>
+      <div class="row"><span>Longitude</span><span id="lng">—</span></div>
+      <div class="row"><span>Accuracy</span><span id="accuracy">—</span></div>
+      <div class="row"><span>Last update</span><span id="updatedAt">—</span></div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+  <script src="js/user.js"></script>
+</body>
+</html>
